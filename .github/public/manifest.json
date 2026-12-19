@@ -1,0 +1,9 @@
+{
+  "name": "ফার্মেসি কোড ও ইনভেন্টরি",
+  "short_name": "ফার্মেসি বিলিং",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F3F4F6",
+  "theme_color": "#059669",
+  "lang": "bn"
+}
