@@ -1,0 +1,9 @@
+{
+  "appId": "com.geopharmacy.app",
+  "appName": "ফার্মেসি কোড ও ইনভেন্টরি",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
